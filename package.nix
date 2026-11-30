@@ -8,22 +8,22 @@
   rsync,
   openssh,
 }: let
-  version = "0.7.36";
+  version = "0.7.46";
 
   # Upstream publishes one static binary per platform, plus a .sha256
   # beside it; the hashes below are those files, converted to SRI.
   platforms = {
     x86_64-linux = {
       path = "linux/amd64";
-      hash = "sha256-QKer3Ul0vRHmHGT3DIj985RLN6pFVbz8zHlFFzbShII=";
+      hash = "sha256-sk2hCuWhwdV0j7p2JXwQGBqtGWTBEHt6fVH2D4giOAM=";
     };
     aarch64-linux = {
       path = "linux/arm64";
-      hash = "sha256-gJwO+erDRux8U+GITQsKdcLjSBhBvcmMylxWu4OJxco=";
+      hash = "sha256-R/xKCTB1YtNYNPJmQM27rytugkDP6FLRlSSlQxqvc8w=";
     };
     aarch64-darwin = {
       path = "darwin/arm64";
-      hash = "sha256-+FEOa4Z02ZxVTYZ1nmWR14ByZuZg+J+Rwu44l3+L+zc=";
+      hash = "sha256-HhTJZSuDR9qHAbMNwP3xRRIcYMrW+pQV5G8FWbdn/Sw=";
     };
   };
 
